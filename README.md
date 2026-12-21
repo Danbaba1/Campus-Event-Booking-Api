@@ -1,13 +1,19 @@
 # Project Title
+
 A campus event booking API
 
 # Project Description
-A small backend API for booking seats at campus events 
+
+A small backend API for booking seats at campus events
 
 ## How to run it
-- Git clone `https://github.com/Danbaba1/Campus-Event-Booking-Api.git`
+
+- Clone repository `git clone https://github.com/Danbaba1/Campus-Event-Booking-Api.git`
+- Install dependencies `npm install`
+- Start server `npm run dev`
 
 ## Example Request
+
 POST /api/events
 
 ```
