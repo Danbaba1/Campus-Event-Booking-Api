@@ -1,17 +1,19 @@
 import { events } from '../event.js';
+import { dateTimeConverter } from '../helpers/dateTime.js';
 
 export const createEvent = (title, description, venue, startTime, endTime, totalSeats) => {
     const data = { title, description, venue, startTime, endTime, totalSeats };
-    data.startTime = new Date(Date.now()).toString();
-    data.endTime = new Date((endTime * 60 * 60 * 1000) + Date.now()).toString();
+    data.startTime = dateTimeConverter(startTime);
+    data.endTime = dateTimeConverter(endTime);
 
-    events.push({
+    const event = {
         title: data.title,
         description: data.description,
         venue: data.venue,
-        startTime: data.startTime,
-        endTime: data.endTime,
+        startTime: data.startTime.toLocaleTimeString(),
+        endTime: data.endTime.toLocaleTimeString(),
         totalSeats: data.totalSeats
-    });
-    return events;
+    };
+    events.push(event);
+    return event;
 }

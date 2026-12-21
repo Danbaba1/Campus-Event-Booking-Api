@@ -21,8 +21,8 @@ POST /api/events
     "title": "Unilag Treat",
     "description": "A get together at noon",
     "venue": "Unilag guest house",
-    "startTime": 0,
-    "endTime": 6,
+    "startTime": "02:00",
+    "endTime": "06:00",
     "totalSeats": 34
 }
 ```
