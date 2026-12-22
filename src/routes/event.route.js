@@ -1,6 +1,7 @@
 import express from 'express';
-import { postEvent } from '../controllers/event.controller.js';
+import { postEvent, getAllEvents } from '../controllers/event.controller.js';
 
 export const router = express.Router();
 
 router.post('/events', postEvent);
+router.get('/events', getAllEvents);

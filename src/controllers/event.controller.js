@@ -1,4 +1,4 @@
-import { createEvent } from '../services/event.service.js';
+import { createEvent, listUpcomingEvents } from '../services/event.service.js';
 
 export const postEvent = (req, res) => {
     try {
@@ -9,5 +9,16 @@ export const postEvent = (req, res) => {
         });
     } catch (err) {
         return res.status(500).json({ err });
+    }
+}
+
+export const getAllEvents = (req, res) => {
+    try {
+        const events = listUpcomingEvents();
+        res.status(200).json({
+            events
+        });
+    } catch (err) {
+        res.status(500).json({ err });
     }
 }

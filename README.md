@@ -26,3 +26,8 @@ POST /api/events
     "totalSeats": 34
 }
 ```
+
+## Where I got stuck
+
+- listupcoming events service function
+- Returning only events that have not ended yet
